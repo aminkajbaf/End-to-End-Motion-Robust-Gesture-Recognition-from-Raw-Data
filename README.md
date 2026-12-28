@@ -32,4 +32,4 @@ Citation information for the paper will be added upon publication.
 
 For the dataset, please cite the corresponding IEEE DataPort record:
 
-A. Kajbaf, “MRRD: Motion-Robust Radar Dataset,” IEEE DataPort, 2026. DOI: 10.21227/ewtg-nj09.
+A. Kajbaf, “MRRD: Motion-Robust Radar Dataset,” IEEE DataPort, 2026. [DOI: 10.21227/ewtg-nj09](https://dx.doi.org/10.21227/ewtg-nj09).
