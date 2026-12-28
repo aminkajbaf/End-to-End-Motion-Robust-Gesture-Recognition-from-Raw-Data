@@ -13,7 +13,7 @@ The source code will be made publicly available in this repository upon publicat
 The dataset used in this study, the Motion-Robust Radar Dataset (MRRD), is publicly available through IEEE DataPort:
 
 MRRD: Motion-Robust Radar Dataset
-DOI: 10.21227/ewtg-nj09
+[DOI: 10.21227/ewtg-nj09](https://dx.doi.org/10.21227/ewtg-nj09)
 
 🔗 Source Code
 
